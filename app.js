@@ -874,15 +874,15 @@ includes
 /*==================================== Question No 64 =========================================
 currying funciton 
 ======================================= Answer =====================================*/
-// function main(a){
-//     return function(b){
-//         return function(c){
-//             return a + b + c
-//         }
-//     }
-// }
-// let ans = main(5)(10)(800)
-// console.log(ans)
+function main(a){
+    return function(b){
+        return function(c){
+            return a + b + c
+        }
+    }
+}
+let ans = main(5)(10)(800)
+console.log(ans)
 /*==================================== Question No 65 =========================================
 Object.is()
 ======================================= Answer =====================================*/
@@ -923,7 +923,7 @@ object.key,values and entries
 // console.log(Object.values(obj));
 // console.log(Object.entries(obj))
 /*==================================== Question No 68 =========================================
-
+Object.groupBy()
 ======================================= Answer =====================================*/
 let obj = [
     {
